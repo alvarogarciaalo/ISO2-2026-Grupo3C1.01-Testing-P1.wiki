@@ -2,7 +2,6 @@
 
 * **Asignatura:** Ingeniería del Software 2 (ISO2 - 2026)
 * **Grupo:** 3C1.01 — Problema 1 (Aparcamiento)
-* **Responsables del Paso 3 (Pareja 3):** [Nombre y Apellidos Integrante 1] y [Nombre y Apellidos Integrante 2]
 * **Rama de trabajo:** `hotfix` (creada a partir de `develop`, commit base `1eb9422`)
 * **Clase de pruebas implementada:** `src/test/java/aparcamiento/dominio/AparcamientoTest.java`
 
